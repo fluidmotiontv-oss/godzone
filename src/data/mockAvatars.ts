@@ -1,8 +1,48 @@
-import { AvatarData } from '../types';
+import { AvatarData, TriadInfo } from '../types';
+
+export const TRIADS_METADATA: TriadInfo[] = [
+  {
+    id: 'abyssal-vanguard',
+    number: 1,
+    name: 'TRIAD I: ABYSSAL VANGUARD',
+    theme: 'Deep Trench Neural Ingress & Sub-Bass Vectors',
+    description: 'Specialized deep-sea tactical nodes operating across extreme trench pressures with bioluminescent and infrasonic resonance.',
+    accentColor: '#00f3ff',
+    secondaryColor: '#ff007f',
+    avatarIds: ['night-fish', 'leviathan-hydra', 'nautilus-x'],
+    synergyBuff: '+45% Trench Ingress Coherence & Sub-Harmonic Amplification'
+  },
+  {
+    id: 'kinetic-apex',
+    number: 2,
+    name: 'TRIAD II: KINETIC APEX',
+    theme: 'Bio-Mechanical Relativistic Strikers & Paua Armor',
+    description: 'High-velocity kinetic defense and offensive strike avatars utilizing fragmented code interrupts and iridescent paua shockwaves.',
+    accentColor: '#38ef7d',
+    secondaryColor: '#ff007f',
+    avatarIds: ['mantis-v1', 'viper-9', 'scarab-aegis'],
+    synergyBuff: '+60% Kinetic Shockwave Velocity & Plasma Ring Cascade'
+  },
+  {
+    id: 'horizon-monolith',
+    number: 3,
+    name: 'TRIAD III: HORIZON MONOLITH',
+    theme: 'Quantum Monolith & Horizon Singularity Matrix',
+    description: 'The master monolithic command pillars managing dimensional foldings, plasma storms, and universal neural clock cycles.',
+    accentColor: '#ff007f',
+    secondaryColor: '#ffd700',
+    avatarIds: ['dragon9-core', 'solar-wyrm', 'zero-matrix'],
+    synergyBuff: '100% Singularity Overdrive & 54-Minute Quantum Horizon Lock'
+  }
+];
 
 export const INITIAL_AVATARS: AvatarData[] = [
+  // --- TRIAD I: ABYSSAL VANGUARD ---
   {
     id: 'night-fish',
+    triadId: 'abyssal-vanguard',
+    triadNumber: 1,
+    matrixSlot: 1,
     name: 'Night Fish',
     codename: 'DEEP_SYNC_01',
     formTitle: 'Deep Sync / Angler-Dragon Form',
@@ -12,9 +52,16 @@ export const INITIAL_AVATARS: AvatarData[] = [
     secondaryColor: '#ff007f',
     glowGradient: 'from-cyan-500 via-blue-600 to-pink-500',
     aestheticSummary: 'Holographic neon cyan/magenta vector anglerfish intertwined with dragon scales, set against deep-sea tactical HUD interfaces.',
-    tacticalQuote: '"Through trench zero, we light the neural abyss."',
+    tacticalQuote: '"Through trench zero, we light the neural abyss with pure 808 sub-pressure."',
     avatarSignature: 'NF-DRG9-001',
-    glyphTags: ['ANGLER_LURE', 'DRAGON_SCALES', 'ABYSS_HUD', 'SUB_BASS'],
+    glyphTags: ['ANGLER_LURE', 'DRAGON_SCALES', 'SUB_BASS_808', 'SLAP_WAH'],
+    cartoonMusician: {
+      instrumentName: 'Deep-Sea 808 Sub-Bass & Neon Slap Wah',
+      funkRole: 'Sub-Bass Foundation & Low-End Slap Riffs',
+      grooveProfile: 'Heavy rolling 38Hz 808 kicks on D1, D4, and D7 with funky muted thumb slaps.',
+      comicBubble: '*SLAP-808!*',
+      signatureSoundTitle: 'Abyssal Trench Sub-Drop Slap'
+    },
     vocalProfile: {
       frequencyRange: '32Hz - 60Hz',
       harmonicTriggers: 'Hieroglyphic Sub-bass Data Pulses',
@@ -46,7 +93,7 @@ export const INITIAL_AVATARS: AvatarData[] = [
       progress: 0,
       renderSeconds: 10,
       model: 'Google Veo 2.0-Pro',
-      prompt: 'Holographic neon cyan and magenta anglerfish dragon hybrid swimming through deep sea tactical HUD interfaces, cinematic lighting, 4k, cyberpunk style',
+      prompt: 'Holographic neon cyan and magenta anglerfish dragon hybrid playing a double-necked neon bass guitar through deep sea tactical HUD interfaces, 4k cyberpunk style',
       generationLog: [
         'Booting Veo 2.0 neural render pipe...',
         'Compiling deep sea shader meshes...',
@@ -55,9 +102,140 @@ export const INITIAL_AVATARS: AvatarData[] = [
     }
   },
   {
+    id: 'leviathan-hydra',
+    triadId: 'abyssal-vanguard',
+    triadNumber: 1,
+    matrixSlot: 2,
+    name: 'Leviathan Hydra',
+    codename: 'TRENCH_TITAN_02',
+    formTitle: 'Bio-Electric Trench Kraken / Hydra Core',
+    role: 'Trench Fortress & Oceanic Bio-Electric Disrupter',
+    status: 'CALM',
+    accentColor: '#00d2ff',
+    secondaryColor: '#9d4edd',
+    glowGradient: 'from-blue-500 via-indigo-600 to-purple-600',
+    aestheticSummary: 'Multi-tentacled holographic kraken-hydra pulsing with bioluminescent cyan arcs and dark purple abyssal ink vortices.',
+    tacticalQuote: '"Ten thousand fathoms deep, the skunky dub organ swells."',
+    avatarSignature: 'LVH-ABYS-002',
+    glyphTags: ['TENTACLE_VORTEX', 'BIO_ELECTRIC', 'DUB_ORGAN', 'ROTARY_CHORD'],
+    cartoonMusician: {
+      instrumentName: 'Skunky Trench Hammond Organ & Dub Sirens',
+      funkRole: 'Dirty Dub Chords, Rotary Swells & Tape Bubbles',
+      grooveProfile: 'Minor 9th skunky reggae/trip-hop organ stabs on D2, D5, and D8 with rotary vibrato.',
+      comicBubble: '*SKUNK-CHORD!*',
+      signatureSoundTitle: 'Bioluminescent Dub Siren Stab'
+    },
+    vocalProfile: {
+      frequencyRange: '45Hz - 80Hz',
+      harmonicTriggers: 'Bioluminescent Resonant Pulses',
+      description: 'Low-frequency rhythmic ocean hum paired with surging electric crackles across trench depths.',
+      subType: 'sub-bass',
+      baseFreqHz: 54,
+      modulationHz: 1.2,
+    },
+    morphingResidue: {
+      type: 'vortex-ink',
+      title: 'Bio-Electric Ink Vortices & Plasma Arcs',
+      description: 'Swirling deep violet ink vortex particles dispersing into neon blue electric filaments.',
+      particleStyle: 'vortex-ink',
+      primaryColor: '#00d2ff',
+      secondaryColor: '#9d4edd',
+    },
+    telemetry: {
+      syncRate: 97.9,
+      harmonicFreqHz: 58.2,
+      powerOutputGW: 28.5,
+      coreTempCelsius: -1.8,
+      plasmaPressureMPa: 186.4,
+      quantumCoherencePct: 98.4,
+      latencyMs: 4.8,
+      activeThreads: 256,
+    },
+    videoIntro: {
+      status: 'idle',
+      progress: 0,
+      renderSeconds: 10,
+      model: 'Google Veo 2.0-Pro',
+      prompt: 'Colossal bioluminescent Leviathan Hydra kraken playing multiple swirling holographic synth keyboards rising from ocean abyss, 4k cinematic HDR',
+      generationLog: [
+        'Calculating volumetric fluid mechanics...',
+        'Synthesizing multi-head hydra mesh...',
+        'Electric arc shader pass completed.'
+      ]
+    }
+  },
+  {
+    id: 'nautilus-x',
+    triadId: 'abyssal-vanguard',
+    triadNumber: 1,
+    matrixSlot: 3,
+    name: 'Nautilus-X',
+    codename: 'SPIRAL_ANCHOR_03',
+    formTitle: 'Golden Spiral / Armored Sub-Tactical',
+    role: 'Heavy Abyssal Ingress Shield & Spiral Hull',
+    status: 'CALM',
+    accentColor: '#ffd700',
+    secondaryColor: '#00f3ff',
+    glowGradient: 'from-amber-400 via-teal-500 to-cyan-500',
+    aestheticSummary: 'Fibonacci golden spiral titanium shell reinforced with neon turquoise chambers and pressurized sonic vents.',
+    tacticalQuote: '"Fibonacci rhythms unlock the hop-scot swing."',
+    avatarSignature: 'NTL-GOLD-003',
+    glyphTags: ['FIBONACCI_SHELL', 'TITANIUM_CORE', 'HOP_SCOT_DRUM', 'SHAKER_SWING'],
+    cartoonMusician: {
+      instrumentName: 'Infrasonic Fibonacci Rotor Drum & Shell Percussion',
+      funkRole: 'Hop-Scot Shakers, Metallic Rimshots & Syncopation',
+      grooveProfile: 'Crisp golden spiral rimshots on D3, D6, D8 and swinging metallic cabasa shakers.',
+      comicBubble: '*HOP-SCOT!*',
+      signatureSoundTitle: 'Fibonacci Metallic Shaker Roll'
+    },
+    vocalProfile: {
+      frequencyRange: '20Hz - 40Hz',
+      harmonicTriggers: 'Infrasonic Pressurized Chamber Echoes',
+      description: 'Heavy infrasonic drone reverberating through resonant titanium spiral chambers.',
+      subType: 'infrasonic',
+      baseFreqHz: 28,
+      modulationHz: 0.5,
+    },
+    morphingResidue: {
+      type: 'titanium-spiral',
+      title: 'Golden Spiral Geometry & Titanium Shards',
+      description: 'Rotating golden logarithmic spirals decomposing into micro-fractured titanium plates.',
+      particleStyle: 'titanium-spiral',
+      primaryColor: '#ffd700',
+      secondaryColor: '#00f3ff',
+    },
+    telemetry: {
+      syncRate: 99.2,
+      harmonicFreqHz: 32.0,
+      powerOutputGW: 21.0,
+      coreTempCelsius: 0.4,
+      plasmaPressureMPa: 420.5,
+      quantumCoherencePct: 99.4,
+      latencyMs: 3.5,
+      activeThreads: 192,
+    },
+    videoIntro: {
+      status: 'idle',
+      progress: 0,
+      renderSeconds: 10,
+      model: 'Google Veo 2.0-Pro',
+      prompt: 'Futuristic armored golden spiral Nautilus submarine titan playing rotary acoustic percussion bells in deep ocean trench, 4K sci-fi',
+      generationLog: [
+        'Compiling Fibonacci logarithmic curves...',
+        'Applying brushed titanium normal maps...',
+        'Pressurized cavitation light passes active.'
+      ]
+    }
+  },
+
+  // --- TRIAD II: KINETIC APEX ---
+  {
     id: 'mantis-v1',
+    triadId: 'kinetic-apex',
+    triadNumber: 2,
+    matrixSlot: 4,
     name: 'Mantis v.1',
-    codename: 'PAUA_GUARD_02',
+    codename: 'PAUA_GUARD_04',
     formTitle: 'Paua Punch / Kinetic Guard',
     role: 'Bio-Mechanical Frontline Striker & Kinetic Defense',
     status: 'CALM',
@@ -65,9 +243,16 @@ export const INITIAL_AVATARS: AvatarData[] = [
     secondaryColor: '#ff007f',
     glowGradient: 'from-emerald-400 via-cyan-500 to-pink-500',
     aestheticSummary: 'Bio-mechanical mantis exoskeleton infused with iridescent paua shell shimmer, high-contrast neon outlines.',
-    tacticalQuote: '"Kinetic precision at relativistic speeds."',
-    avatarSignature: 'MNT-KNT-002',
-    glyphTags: ['PAUA_SHIMMER', 'KINETIC_SCYTHE', 'PLASMA_RING', '8KHZ_CHIRP'],
+    tacticalQuote: '"Relativistic sickle cuts make the dirtiest vinyl scratches."',
+    avatarSignature: 'MNT-KNT-004',
+    glyphTags: ['PAUA_SHIMMER', 'VINYL_SCRATCH', 'CHIRP_HAT', '8KHZ_CUT'],
+    cartoonMusician: {
+      instrumentName: 'Paua Dual Turntables & Dirty Vinyl Skratch Rig',
+      funkRole: 'Baby Scratches, Flare Cuts, Transformer Chirps & 16th Hats',
+      grooveProfile: 'Rapid-fire vinyl scratch chirps on D2, D4, D6, D8, and D9.',
+      comicBubble: '*SKRATCH-CHIRP!*',
+      signatureSoundTitle: 'Paua Turntable Transformer Chirp'
+    },
     vocalProfile: {
       frequencyRange: '8kHz - 12kHz',
       harmonicTriggers: 'High-Frequency Fragmented Code Chirps',
@@ -87,7 +272,7 @@ export const INITIAL_AVATARS: AvatarData[] = [
     telemetry: {
       syncRate: 99.7,
       harmonicFreqHz: 9840,
-      powerOutputGW: 22.4,
+      powerOutputGW: 34.2,
       coreTempCelsius: 38.6,
       plasmaPressureMPa: 312.0,
       quantumCoherencePct: 98.7,
@@ -99,7 +284,7 @@ export const INITIAL_AVATARS: AvatarData[] = [
       progress: 0,
       renderSeconds: 10,
       model: 'Google Veo 2.0-Pro',
-      prompt: 'Bi-mechanical mantis exoskeleton with iridescent paua shell shimmer executing a kinetic punch, plasma ring shockwave residues, neon glow, cyberpunk style',
+      prompt: 'Bi-mechanical mantis exoskeleton DJing on twin glowing paua shell turntables, cutting vinyl scratches at lightning speed, 4k cyberpunk',
       generationLog: [
         'Initializing paua iridescent raytracer...',
         'Synthesizing kinetic punch impact physics...',
@@ -108,9 +293,140 @@ export const INITIAL_AVATARS: AvatarData[] = [
     }
   },
   {
+    id: 'viper-9',
+    triadId: 'kinetic-apex',
+    triadNumber: 2,
+    matrixSlot: 5,
+    name: 'Viper-9',
+    codename: 'RAZOR_FANG_05',
+    formTitle: 'Relativistic Strike / Venom Circuit',
+    role: 'High-Velocity Interceptor & Circuit Disruptor',
+    status: 'CALM',
+    accentColor: '#39ff14',
+    secondaryColor: '#00f3ff',
+    glowGradient: 'from-lime-400 via-emerald-500 to-cyan-400',
+    aestheticSummary: 'Sleek cyber-serpent woven with toxic emerald fiber-optics, dual plasma fangs, and relativistic afterimage trails.',
+    tacticalQuote: '"Scott Storch keys with toxic acid bite."',
+    avatarSignature: 'VPR-STK-005',
+    glyphTags: ['PLASMA_FANG', 'STORCH_LEAD', 'ACID_KEYTAR', '18KHZ_HISS'],
+    cartoonMusician: {
+      instrumentName: 'Toxic Emerald Laser Keytar & Acid Storch Lead',
+      funkRole: 'Storch-Style Syncopated Middle-Eastern / Funk Lead Riffs',
+      grooveProfile: 'Hypnotic syncopated 16th stabs with resonant filter sweeps on D1, D3, D5, and D7.',
+      comicBubble: '*STORCH-STAB!*',
+      signatureSoundTitle: 'Toxic Acid Storch Keytar Riff'
+    },
+    vocalProfile: {
+      frequencyRange: '14kHz - 18kHz',
+      harmonicTriggers: 'Ultrasonic Plasma Arc Hiss',
+      description: 'Razor-sharp ultrasonic hiss accompanied by high-speed neural clock interrupts.',
+      subType: 'ultrasonic',
+      baseFreqHz: 15400,
+      modulationHz: 18.0,
+    },
+    morphingResidue: {
+      type: 'venom-spark',
+      title: 'Venom Spark Trails & Neon Afterimages',
+      description: 'Neon lime spark ribbons trailing high-speed relativistic vector displacements.',
+      particleStyle: 'venom-spark',
+      primaryColor: '#39ff14',
+      secondaryColor: '#00f3ff',
+    },
+    telemetry: {
+      syncRate: 99.5,
+      harmonicFreqHz: 15600,
+      powerOutputGW: 29.8,
+      coreTempCelsius: 44.2,
+      plasmaPressureMPa: 290.0,
+      quantumCoherencePct: 99.0,
+      latencyMs: 2.9,
+      activeThreads: 384,
+    },
+    videoIntro: {
+      status: 'idle',
+      progress: 0,
+      renderSeconds: 10,
+      model: 'Google Veo 2.0-Pro',
+      prompt: 'Cybernetic neon lime green Viper rocking an angular futuristic keytar shredding lightning laser solos, 4k sci-fi',
+      generationLog: [
+        'Computing supersonic trajectory motion blur...',
+        'Rendering toxic plasma fang emissions...',
+        'Vector afterimage ribbon passes rendered.'
+      ]
+    }
+  },
+  {
+    id: 'scarab-aegis',
+    triadId: 'kinetic-apex',
+    triadNumber: 2,
+    matrixSlot: 6,
+    name: 'Scarab Aegis',
+    codename: 'OBSIDIAN_GUARD_06',
+    formTitle: 'Hyper-Kinetic Fortress / Obsidian Shell',
+    role: 'Heavy Kinetic Deflector & Micro-Shard Dispersion',
+    status: 'CALM',
+    accentColor: '#ff0055',
+    secondaryColor: '#ffd700',
+    glowGradient: 'from-rose-500 via-purple-600 to-amber-500',
+    aestheticSummary: 'Heavy faceted obsidian carapace reinforced with glowing ruby power conduits and kinetic deflection plates.',
+    tacticalQuote: '"The hardest trip-crop snare in the galaxy."',
+    avatarSignature: 'SCB-AEG-006',
+    glyphTags: ['OBSIDIAN_SHELL', 'TRIP_CROP_SNARE', 'CLAP_STOMP', 'RUBY_BURST'],
+    cartoonMusician: {
+      instrumentName: 'Obsidian Shield Trip-Crop Snare & Ruby Claps',
+      funkRole: 'Explosive Backbeat Snares, Gated Claps & Rim Cracks',
+      grooveProfile: 'Massive punchy trip-crop snare hits landing on D3, D6, and D9.',
+      comicBubble: '*TRIP-CRACK!*',
+      signatureSoundTitle: 'Obsidian Carapace Gated Snare'
+    },
+    vocalProfile: {
+      frequencyRange: '6kHz - 9kHz',
+      harmonicTriggers: 'Metallic Carapace Clatter & Resonant Snaps',
+      description: 'Heavy metallic armor impacts shifting into high-frequency deflection harmonic snaps.',
+      subType: 'hf-chirp',
+      baseFreqHz: 7400,
+      modulationHz: 8.0,
+    },
+    morphingResidue: {
+      type: 'obsidian-shard',
+      title: 'Obsidian Plate Micro-Fractures & Ruby Shards',
+      description: 'Diamond-cut obsidian polygonal shards refracting ruby and gold deflector beams.',
+      particleStyle: 'obsidian-shard',
+      primaryColor: '#ff0055',
+      secondaryColor: '#ffd700',
+    },
+    telemetry: {
+      syncRate: 98.8,
+      harmonicFreqHz: 7800,
+      powerOutputGW: 42.1,
+      coreTempCelsius: 52.0,
+      plasmaPressureMPa: 480.2,
+      quantumCoherencePct: 98.9,
+      latencyMs: 3.1,
+      activeThreads: 512,
+    },
+    videoIntro: {
+      status: 'idle',
+      progress: 0,
+      renderSeconds: 10,
+      model: 'Google Veo 2.0-Pro',
+      prompt: 'Heavy obsidian cyber scarab slamming dual faceted shields together creating sonic explosion snare hits and ruby lasers, 4k cyberpunk',
+      generationLog: [
+        'Raytracing faceted obsidian crystal reflections...',
+        'Simulating micro-shard kinetic deflection grid...',
+        'Ruby conduit luminescence bloom applied.'
+      ]
+    }
+  },
+
+  // --- TRIAD III: HORIZON MONOLITH ---
+  {
     id: 'dragon9-core',
+    triadId: 'horizon-monolith',
+    triadNumber: 3,
+    matrixSlot: 7,
     name: 'Dragon9 Core',
-    codename: 'MONOLITH_PRIME',
+    codename: 'MONOLITH_PRIME_07',
     formTitle: 'System Matrix / Holographic Control',
     role: 'Overlord Monolith & Horizon Plasma Synchronizer',
     status: 'CALM',
@@ -118,9 +434,16 @@ export const INITIAL_AVATARS: AvatarData[] = [
     secondaryColor: '#00f3ff',
     glowGradient: 'from-pink-500 via-purple-600 to-cyan-400',
     aestheticSummary: 'Advanced UI monolith, deep-sea encrypted container, glowing neon glyphs, and Horizon Engine plasma storms.',
-    tacticalQuote: '"All matrices converge at the ninth axis."',
-    avatarSignature: 'D9-SYS-009',
-    glyphTags: ['HORIZON_ENGINE', 'MONOLITH_CONTAINER', 'PLASMA_STORM', 'HARMONIC_CHORD'],
+    tacticalQuote: '"No limit! 9 D\'s a bar worldwide number one hit!"',
+    avatarSignature: 'D9-SYS-007',
+    glyphTags: ['HORIZON_ENGINE', 'MONOLITH_MPC', 'VOX_CHOP', 'D9_MC'],
+    cartoonMusician: {
+      instrumentName: 'Monolith Master MPC Sampler & MC Vocal Box',
+      funkRole: 'Master Sample Chops, Glitch Vocal Vox & Matrix Chords',
+      grooveProfile: 'Resonant neo-soul/funk chords and iconic "D-D-Dragon Nine!" chops on D1, D5, and D9.',
+      comicBubble: '*D9-NO-LIMIT!*',
+      signatureSoundTitle: 'Master Monolith Vocal Chop'
+    },
     vocalProfile: {
       frequencyRange: 'Multi-Layer Resonant Chords',
       harmonicTriggers: 'Synthesized Terminal Feedback Harmonics',
@@ -152,11 +475,137 @@ export const INITIAL_AVATARS: AvatarData[] = [
       progress: 0,
       renderSeconds: 10,
       model: 'Google Veo 2.0-Pro',
-      prompt: 'Advanced holographic UI monolith with deep sea encrypted containers, glowing neon glyphs, Horizon Engine plasma storms, cinematic sci-fi',
+      prompt: 'Dragon9 monolithic holographic MC conducting a 9-avatar funk symphony with floating glowing pads and quantum grid fireworks, 4k sci-fi',
       generationLog: [
         'Engaging Horizon Engine plasma simulation...',
         'Compiling encrypted deep-sea container geometry...',
         'Cinematic 4K volumetric lighting pass active.'
+      ]
+    }
+  },
+  {
+    id: 'solar-wyrm',
+    triadId: 'horizon-monolith',
+    triadNumber: 3,
+    matrixSlot: 8,
+    name: 'Solar Wyrm',
+    codename: 'PLASMA_CORONA_08',
+    formTitle: 'Horizon Plasma Storm / Corona Dragon',
+    role: 'Solar Corona Overdrive & Thermal Plasma Reactor',
+    status: 'CALM',
+    accentColor: '#ffaa00',
+    secondaryColor: '#ff0055',
+    glowGradient: 'from-amber-400 via-orange-500 to-rose-600',
+    aestheticSummary: 'Serpentine solar dragon woven of swirling golden-orange plasma coronal loops, erupting solar flare prominences, and blinding photon cores.',
+    tacticalQuote: '"Bring the heat! Blazing 528Hz horn stabs across every bar."',
+    avatarSignature: 'SLR-WYM-008',
+    glyphTags: ['SOLAR_CORONA', 'BRASS_STAB', '528HZ_SAW', 'FUNK_HORN'],
+    cartoonMusician: {
+      instrumentName: 'Triple-Bell Plasma Horn Section & Solar Saw Brass',
+      funkRole: 'Funky 70s Tower-of-Power & G-Funk Polyphonic Horn Hits',
+      grooveProfile: 'Blistering dual-saw brass stabs hitting syncopations on D2, D4, D6, and D7.',
+      comicBubble: '*SOLAR-BLAST!*',
+      signatureSoundTitle: 'Solar Flare Polyphonic Horn Hit'
+    },
+    vocalProfile: {
+      frequencyRange: '528Hz + Coronal Sweeps',
+      harmonicTriggers: 'Dual-Sawtooth Plasma Harmonics',
+      description: 'Searing solar flare saw-sweep oscillating through 528Hz transformation harmonics.',
+      subType: 'plasma-saw',
+      baseFreqHz: 528,
+      modulationHz: 6.0,
+    },
+    morphingResidue: {
+      type: 'solar-corona',
+      title: 'Solar Coronal Ejections & Plasma Embers',
+      description: 'Vibrant golden plasma loops fracturing into blinding orange solar coronal embers.',
+      particleStyle: 'solar-corona',
+      primaryColor: '#ffaa00',
+      secondaryColor: '#ff0055',
+    },
+    telemetry: {
+      syncRate: 99.8,
+      harmonicFreqHz: 528.0,
+      powerOutputGW: 114.6,
+      coreTempCelsius: 5800.0,
+      plasmaPressureMPa: 890.4,
+      quantumCoherencePct: 99.6,
+      latencyMs: 1.8,
+      activeThreads: 1536,
+    },
+    videoIntro: {
+      status: 'idle',
+      progress: 0,
+      renderSeconds: 10,
+      model: 'Google Veo 2.0-Pro',
+      prompt: 'Celestial solar dragon playing a blazing golden triple-bell trumpet shooting plasma flares in deep space, 4k cinematic',
+      generationLog: [
+        'Simulating magnetohydrodynamic coronal loops...',
+        'Computing high-energy photon particle scattering...',
+        'Sunburst lens flare volumetric bloom completed.'
+      ]
+    }
+  },
+  {
+    id: 'zero-matrix',
+    triadId: 'horizon-monolith',
+    triadNumber: 3,
+    matrixSlot: 9,
+    name: 'Zero Matrix',
+    codename: 'SINGULARITY_PRIME_09',
+    formTitle: 'Event Horizon / Absolute Singularity',
+    role: 'Singularity Anchor & Universal Matrix Resolver',
+    status: 'CALM',
+    accentColor: '#b5179e',
+    secondaryColor: '#00f3ff',
+    glowGradient: 'from-fuchsia-600 via-purple-700 to-cyan-400',
+    aestheticSummary: 'Gravitational event-horizon sphere distorting spacetime gridlines with rotating photon rings and dark-matter glyph rings.',
+    tacticalQuote: '"At step zero, space bends and the beat drops forever."',
+    avatarSignature: 'ZRO-MTX-009',
+    glyphTags: ['SINGULARITY', 'SUB_DROP', 'TAPE_STOP', 'WARP_GLITCH'],
+    cartoonMusician: {
+      instrumentName: 'Singularity Sub-Drop & Spacetime Tape-Stop Spinback',
+      funkRole: 'Sub-Bass Bombs, Vinyl Tape-Stops, Reverses & Black Hole Drops',
+      grooveProfile: 'Deep 18Hz gravity drops and sudden turnaround tape-stops on D9 to loop back to D1.',
+      comicBubble: '*TAPE-STOP-DROP!*',
+      signatureSoundTitle: 'Singularity Reverse Tape-Stop'
+    },
+    vocalProfile: {
+      frequencyRange: '108Hz + Sub-Warp Tone',
+      harmonicTriggers: 'Gravitational Singularity Collapse Feedback',
+      description: 'Deep gravitational pull sub-tone modulating a phase-shifted 108Hz universal anchor chord.',
+      subType: 'warp-tone',
+      baseFreqHz: 108,
+      modulationHz: 2.2,
+    },
+    morphingResidue: {
+      type: 'event-horizon',
+      title: 'Event Horizon Spacetime Warp & Dark Shards',
+      description: 'Inward swirling photon rings collapsing spacetime matrix coordinates into pure light points.',
+      particleStyle: 'event-horizon',
+      primaryColor: '#b5179e',
+      secondaryColor: '#00f3ff',
+    },
+    telemetry: {
+      syncRate: 100.0,
+      harmonicFreqHz: 108.0,
+      powerOutputGW: 248.0,
+      coreTempCelsius: 0.0,
+      plasmaPressureMPa: 1200.0,
+      quantumCoherencePct: 100.0,
+      latencyMs: 0.8,
+      activeThreads: 2048,
+    },
+    videoIntro: {
+      status: 'idle',
+      progress: 0,
+      renderSeconds: 10,
+      model: 'Google Veo 2.0-Pro',
+      prompt: 'Hypnotic dark-matter event horizon singularity DJ spinning galaxies with spacetime reverse spinbacks, 4k interstellar cinematography',
+      generationLog: [
+        'Calculating general relativistic gravitational lensing...',
+        'Simulating accretion disk photon ring shaders...',
+        'Spacetime grid warp pass completed.'
       ]
     }
   }
