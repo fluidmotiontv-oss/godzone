@@ -1,0 +1,6 @@
+{
+  "name": "Night Fish Dragon9 - Avatar Hub",
+  "description": "God-Level Unified Ecosystem & Cinematic Avatar Hub featuring Night Fish, Mantis v.1, and Dragon9 Core with real-time state synchronization, harmonic vocal profiles, and cinematic intro video generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

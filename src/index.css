@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --holo-cyan: #00f3ff;
+    --holo-magenta: #ff007f;
+    --holo-gold: #ffd700;
+    --holo-emerald: #00ffaa;
+    --holo-paua-1: #00f2fe;
+    --holo-paua-2: #4facfe;
+    --holo-paua-3: #8a2be2;
+    --holo-bg-abyss: #030712;
+    --holo-bg-surface: #090e1f;
+    --holo-border-glass: rgba(0, 243, 255, 0.25);
+    --holo-glow-cyan: 0 0 20px rgba(0, 243, 255, 0.55), 0 0 40px rgba(0, 243, 255, 0.25);
+    --holo-glow-magenta: 0 0 20px rgba(255, 0, 127, 0.55), 0 0 40px rgba(255, 0, 127, 0.25);
+    --holo-glow-combined: 0 0 15px rgba(0, 243, 255, 0.4), 0 0 30px rgba(255, 0, 127, 0.3);
+  }
+
+  body {
+    background-color: var(--holo-bg-abyss);
+    color: #e2e8f0;
+    font-family: 'JetBrains Mono', monospace;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Orbitron', 'Chakra Petch', sans-serif;
+    letter-spacing: 0.05em;
+  }
+}
+
+/* Custom Holographic & Cyberpunk Utilities */
+.holo-grid-bg {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(0, 243, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 243, 255, 0.06) 1px, transparent 1px);
+}
+
+.holo-radar-sweep {
+  background: conic-gradient(from 0deg at 50% 50%, rgba(0, 243, 255, 0.15) 0deg, transparent 60deg, transparent 360deg);
+  animation: radarRotate 6s linear infinite;
+}
+
+@keyframes radarRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.holo-glass-panel {
+  background: rgba(8, 14, 30, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(0, 243, 255, 0.22);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.6), inset 0 0 16px rgba(0, 243, 255, 0.04);
+}
+
+.holo-glass-panel-magenta {
+  background: rgba(18, 8, 22, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 0, 127, 0.25);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.6), inset 0 0 16px rgba(255, 0, 127, 0.05);
+}
+
+.holo-glass-active {
+  border-color: rgba(0, 243, 255, 0.85);
+  box-shadow: 0 0 25px rgba(0, 243, 255, 0.35), inset 0 0 20px rgba(0, 243, 255, 0.12);
+}
+
+.holo-glass-kinetic {
+  border-color: rgba(255, 0, 127, 0.9);
+  box-shadow: 0 0 30px rgba(255, 0, 127, 0.45), inset 0 0 25px rgba(255, 0, 127, 0.2);
+  animation: kineticPulse 1.8s ease-in-out infinite alternate;
+}
+
+@keyframes kineticPulse {
+  0% { box-shadow: 0 0 20px rgba(255, 0, 127, 0.3), inset 0 0 10px rgba(255, 0, 127, 0.1); }
+  100% { box-shadow: 0 0 40px rgba(255, 0, 127, 0.65), 0 0 60px rgba(0, 243, 255, 0.3), inset 0 0 25px rgba(255, 0, 127, 0.3); }
+}
+
+.holo-scanline {
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0),
+    rgba(255,255,255,0) 50%,
+    rgba(0, 243, 255, 0.08) 50%,
+    rgba(0, 243, 255, 0.08)
+  );
+  background-size: 100% 4px;
+}
+
+.holo-border-corner {
+  position: relative;
+}
+.holo-border-corner::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  width: 12px;
+  height: 12px;
+  border-top: 2px solid var(--holo-cyan);
+  border-left: 2px solid var(--holo-cyan);
+}
+.holo-border-corner::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  width: 12px;
+  height: 12px;
+  border-bottom: 2px solid var(--holo-magenta);
+  border-right: 2px solid var(--holo-magenta);
+}
+
+.paua-shimmer {
+  background: linear-gradient(135deg, #00f3ff 0%, #38ef7d 25%, #ff007f 50%, #7928ca 75%, #00f3ff 100%);
+  background-size: 300% 300%;
+  animation: pauaShift 4s ease infinite;
+}
+
+@keyframes pauaShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #060b18;
+}
+::-webkit-scrollbar-thumb {
+  background: #0e304f;
+  border-radius: 3px;
+  border: 1px solid rgba(0, 243, 255, 0.3);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00f3ff;
+}
